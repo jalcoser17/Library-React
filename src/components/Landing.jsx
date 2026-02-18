@@ -1,7 +1,5 @@
 import React from "react";
 import UndrawBooks from "../assets/Undraw_Books.svg";
-import { Link } from "react-router-dom";
-import Featured from "./Featured";
 
 const Landing = () => {
   return (

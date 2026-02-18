@@ -1,4 +1,3 @@
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import React, { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import Rating from "./Rating";
@@ -20,7 +19,7 @@ const mountedRef = useRef(true);
       }
     };
     return () => {
-      // when the component unmounts, set the ref to false so we don't try to update state
+      // when the component unmounts, set the ref to false so we don't fight the onload
       mountedRef.current = false;
     };
   })  
